@@ -1,0 +1,40 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <title>Tropyglot · Learn languages with YouTube</title>
+  <meta name="description" content="Tropyglot turns any YouTube video into a language lesson: translated subtitles in your language, tap-to-translate words, quizzes, dictation, flashcards, progress tracking and a leaderboard.">
+  <meta name="theme-color" content="#0E9F6E">
+  <meta property="og:title" content="Tropyglot · Learn languages with YouTube">
+  <meta property="og:description" content="Turn any YouTube video into an interactive language lesson.">
+  <meta property="og:type" content="website">
+  <link rel="icon" href="assets/favicon.svg" type="image/svg+xml">
+  <link rel="apple-touch-icon" href="assets/icon-512.png">
+  <link rel="manifest" href="manifest.webmanifest">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+  <script>
+    /* Apply the saved theme before the page paints (prevents a white flash in dark mode). */
+    try {
+      var th = JSON.parse(localStorage.getItem('tg.theme') || '"auto"');
+      var dark = th === 'dark' || (th === 'auto' && window.matchMedia && matchMedia('(prefers-color-scheme: dark)').matches);
+      document.documentElement.dataset.theme = dark ? 'dark' : 'light';
+    } catch (e) {}
+  </script>
+</head>
+<body>
+  <a class="skip-link" href="#view">Skip to content</a>
+  <header class="topbar" id="topbar"></header>
+  <main id="view" class="view" tabindex="-1">
+    <div class="boot"><div class="spinner"></div></div>
+  </main>
+  <footer class="footer" id="footer"></footer>
+  <nav class="bottom-nav" id="bottomNav" aria-label="Main"></nav>
+  <div id="toasts" class="toasts" aria-live="polite"></div>
+  <noscript><p style="padding:2rem;text-align:center">Tropyglot needs JavaScript to run.</p></noscript>
+  <script type="module" src="js/app.js"></script>
+</body>
+</html>

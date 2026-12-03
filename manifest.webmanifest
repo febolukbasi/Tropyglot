@@ -1,0 +1,14 @@
+{
+  "name": "Tropyglot",
+  "short_name": "Tropyglot",
+  "description": "Learn languages with any YouTube video.",
+  "start_url": "./",
+  "scope": "./",
+  "display": "standalone",
+  "background_color": "#F8F8F4",
+  "theme_color": "#0E9F6E",
+  "icons": [
+    { "src": "assets/favicon.svg", "sizes": "any", "type": "image/svg+xml" },
+    { "src": "assets/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any maskable" }
+  ]
+}

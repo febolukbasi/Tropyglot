@@ -1,0 +1,13 @@
+# Only needed if you deploy with the Wrangler command-line tool.
+# (The README shows the easier copy-and-paste way in the Cloudflare dashboard.)
+name = "tropyglot"
+main = "worker.js"
+compatibility_date = "2025-01-01"
+
+[vars]
+# Put your GitHub Pages address here to stop other websites from using your worker:
+# ALLOWED_ORIGINS = "https://yourname.github.io"
+
+# Free Workers AI (speech recognition, AI translation, conversation partner):
+[ai]
+binding = "AI"
